@@ -142,11 +142,8 @@ Prediction
 
 ## 🌐 Live Demo
 
-**Streamlit App**
 
-https://house-price-prediction-webapp.streamlit.app
-
-> *(Update this link after deployment if Streamlit assigns a different URL.)*
+[House Price Prediction WebApp](https://house-price-prediction-webapp.streamlit.app/)
 ---
 
 ## 👩‍💻 Author
